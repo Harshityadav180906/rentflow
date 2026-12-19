@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "RentFlow",
+    "slug": "rentflow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "rentflow",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rentflow.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "RentFlow needs camera access to capture payment proofs and maintenance issue photos.",
+        "NSPhotoLibraryUsageDescription": "RentFlow needs photo library access to upload payment screenshots, ticket photos, and verification documents."
+      }
+    },
+    "android": {
+      "package": "com.rentflow.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "POST_NOTIFICATIONS"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      }
+    },
+    "notification": {
+      "color": "#2563eb",
+      "androidMode": "default",
+      "androidCollapsedTitle": "RentFlow Alert"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#2563eb",
+          "defaultChannel": "default"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow RentFlow to access your photos to upload payment proofs and maintenance photos.",
+          "cameraPermission": "Allow RentFlow to access your camera to capture issue photos and receipts."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
